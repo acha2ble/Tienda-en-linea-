@@ -3,216 +3,974 @@ var WA_NUMERO="51942066066";            // WhatsApp con código de país, sin + 
 var CORREO_TIENDA="jhonkaretera@gmail.com"; // correo que recibe los pedidos
 // ===============================================
 var P=[
- {
-    id: 1,                  // Número único del producto
-    n: "SHAMPOO 1LITRO NATURAL-MANZANILLA",                  // Nombre del producto
-    d: "Shampoo para bebé Tuinies, disponible en variedades Natural y Manzanilla, en presentación de 1 litro por unidad. Cada caja contiene 12 unidades de un solo color.",                  // Descripción
-    p: 162.0,                // Precio actual
-                    // Precio anterior (opcional, para ofertas)
-    s: 99999999,                   // Cantidad disponible en stock
-    c: ["#6cb7f5", "#2f7fe0"], // Colores decorativos
-    q: 12,                   // Cantidad de unidades por paquete
-    e: "📦",                // Emoji del producto
-    img: "img/shampo1.jpeg",                // Imagen principal
-    fotos: [                // Fotografías adicionales
-        "img/shampo2.png",
-        "img/shampo3.png"
-    ]
-},
-
- {id:2,
-  n:"TOALLAS HUMEDAS TUINIES 2X100 BIPACK",
-  d:"Toallas húmedas con aroma a Aloe vera, en formato de 2x100 unidades.",
-  p:34.0,
-  o:38.0,
-  s:99999999/*cantidad disponible o agotado para que nose pueda comprar*/,
-  c:["#752341","#6bbc2e"],
-  q:100,
-  e:"🧸",
-  img:"img/presenta bebe.png",
-  fotos:[
-    "img/descripcion toallas.png",
-    "img/foto 3.png",
-  ]
-  
-},
-  
- /* aqui puedo agregar mas productos  copiando de llave a llave canbiando solo las descripciones*/
- {
-    id: 3,                  // Número único del producto
-    n: "SCOOTER CON ASIENTO DISNEY",                  // Nombre del producto
-    d: "MUSICAL,CON LUCES LED EN LOS BORDES,LUCES EN LA LLANTA DELANTERA,CON BLUETOOTH INCORPORADO Y ASIENTO PLEGABLE  -CAJA DE📦10 UND",                  // Descripción
-    p: 710.0,                // Precio actual
-    o: 0.00,                // Precio anterior (opcional, para ofertas)
-    s: 9999999,                   // Cantidad disponible en stock
-    c: ["#6cb7f5", "#2f7fe0"], // Colores decorativos
-    q: 10,                   // Cantidad de unidades por paquete
-    e: "📦",                // Emoji del producto
-    img: "img/scoter1.jpeg",                // Imagen principal
-    fotos: [                // Fotografías adicionales
-        "img/as.jpeg",
-        "img/as2.jpeg",
-        "img/as3.jpeg",
-        "img/as4.jpeg",
-        "img/as5.jpeg"
-    ]
-},
  
- 
- 
- 
- {
-    id: 4,                  // Número único del producto
-    n: "SCOOTER SMALL-6 DISEÑOS",                  // Nombre del producto
-    d: "Scooter con diseños de Disney caja surtida de 10 und",                  // Descripción
-    p: 620.0,                // Precio actual
-    o: 0.00,                // Precio anterior (opcional, para ofertas)
-    s: 99999999,                   // Cantidad disponible en stock
-    c: ["#6cb7f5", "#2f7fe0"], // Colores decorativos
-    q: 10,                   // Cantidad de unidades por paquete
-    e: "📦",                // Emoji del producto
-    img: "img/scoter2.jpeg",                // Imagen principal
-    fotos: [                // Fotografías adicionales
-        "img/scotertod.jpeg",
-        "img/arasin.jpeg",
-        "img/biesin.jpeg",
-        "img/kitsin.jpeg",
-        "img/miksin.jpeg",
-        "img/minisin.jpeg"
-        
-    ]
-},
- 
-  {
-    id: 5,                  // Número único del producto
-    n: "PISOS PLEGABLES-ALFONBRA",                  // Nombre del producto
-    d: `Alfombra Infantil Plegable 🧸CARACTERÍSTICAS PRINCIPALES
-        🧸 Material: Espuma XPE
-        📏 Medidas: 180 × 200 cm
-        📐 Grosor: 2 cm
-        🎨 Diseño: Infantil con estampados coloridos
-        📦 Presentación: Plegable con asa de transporte
-        MODOS DE USO
-        ✅ Zona de juegos
-        ✅ Actividades y aprendizaje`,                  // Descripción
-    p: 650.0,                // Precio actual
-    o: 750,                // Precio anterior (opcional, para ofertas)
-    s: 99999999,                   // Cantidad disponible en stock
-    c: ["#6cb7f5", "#2f7fe0"], // Colores decorativos
-    q: 10,                   // Cantidad de unidades por paquete
-    e: "📦",                // Emoji del producto
-    img: "img/piso1.png",                // Imagen principal
-    fotos: [                // Fotografías adicionales
-        "img/piso2.png",
-        "img/piso3.png"
-        
-    ]
-},
- 
- {id:6,
-  n:"SQUISHY-MANTEQUILLA CON CERA DE 4.OZ",
-  d: `squishy relajante conn cera aplastable
-      🧈 Diseño realista en forma de mantequilla.
-      ✋ Suave y aplastable.
-      ✊Con cera`,
-  p:1440.,
-  o:0.0,
-  s:99999999/*cantidad disponible o agotado para que nose pueda comprar*/,
-  c:["#752341","#6bbc2e"],
-  q:288,
-  e:"🧸",
-  img:"img/mant1.png",
-  fotos:[
-    "img/mant2.png",
-    "img/mant3.png"
-    
-  ]
-  
-},
-
- {id:7,
-  n:"SQUISHY-FRESA GIGANTE",
-  d: `Squishy de Fresa - gigante 
-  🍓 Diseño realista de fresa.
-- 🍓 Aroma agradable a fresa.
-- ✋ Suave, flexible y aplastable.
-- 🎁 Presentación en caja individual.
-- 👧 Edad recomendada: 6 años a más.`,
-  p:528.0,
-  o:0.0,
-  s:99999999/*cantidad disponible o agotado para que nose pueda comprar*/,
-  c:["#752341","#6bbc2e"],
-  q:288,
-  e:"🧸",
-  img:"img/fresa1.png",
-  fotos:[
-    "img/fresa2.png",
-    
-    
-  ]
-  
-},
-
-{id:8,
-  n:"SQUISHY-QUESO GIGANTE",
-  d: `Squishy de queso - gigante 
-  🧀 Diseño realista de queso con agujeros.
-✋ Suave, flexible y aplastable.
-😌 Ideal para jugar y relajarse.
-🎁 Presentación en caja individual.
-👶 Edad recomendada: 3 años a más.`,
-  p:528.0,
-  o:0.0,
-  s:99999999/*cantidad disponible o agotado para que nose pueda comprar*/,
-  c:["#752341","#6bbc2e"],
-  q:288,
-  e:"🧸",
-  img:"img/ques1.png",
-  fotos:[
-    "img/ques2.png",
-  ]
-  
-},
-{id:9,
-  n:"SQUISHY-MINI FRUTAS",
-  d: `Squishy mini frutas  
-  🍓 Diseños variados de mini frutas coloridas.
-  ✋ Suaves, flexibles y aplastables.
-  🌈 Diferentes formas y colores sorpresa.
-  😌 Ideales para jugar y relajarse.
+{
+  id: 11,
+  n: "BUILD & SCREW - 220 PIEZAS",
+  d: `🧩 JUEGO DE CONSTRUCCIÓN BUILD & SCREW - 220 PIEZAS
+  🔧 Set de construcción con taladro de juguete, herramientas y piezas de colores.
+  🏗️ Permite crear diferentes modelos.
+  🧠 Estimula la creatividad, imaginación y coordinación motora.
+  📦 Incluye tablero y maletín portátil para guardar los accesorios.
   👶 Edad recomendada: 3 años a más.`,
-  p:864.0,
-  o:0.0,
-  s:99999999/*cantidad disponible o agotado para que nose pueda comprar*/,
-  c:["#752341","#6bbc2e"],
-  q:288,
-  e:"🧸",
-  img:"img/frut1.png",
-  fotos:[
-    "img/frut2.png",
+  p: 18.90,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f5a623", "#2196f3"],
+  q: 1,
+  e: "🧩",
+  img: "IMG 1/2026-13B/13B-1.png",
+  fotos: [
+    "IMG 1/2026-13B/13B-2.png",
+    "IMG 1/2026-13B/13B-3.png"
   ]
-  
 },
-{id:10,
-  n:"SQUISHY-MINI FRUTAS",
-  d: `Squishy mini frutas  
-  🍓 Diseños variados de mini frutas coloridas.
-  ✋ Suaves, flexibles y aplastables.
-  🌈 Diferentes formas y colores sorpresa.
-  😌 Ideales para jugar y relajarse.
+
+{
+  id: 12,
+  n: "SPACE SCREW BUILDER - 225 PIEZAS",
+  d: `🚀 SPACE SCREW BUILDER - 225 PIEZAS
+  🔧 Juego de construcción con herramientas y piezas de colores.
+  🪐 Permite crear diferentes modelos y figuras.
+  🧠 Estimula la creatividad, imaginación y coordinación motora.
   👶 Edad recomendada: 3 años a más.`,
-  p:864.0,
-  o:0.0,
-  s:99999999/*cantidad disponible o agotado para que nose pueda comprar*/,
-  c:["#752341","#6bbc2e"],
-  q:288,
-  e:"🧸",
-  img:"img/frut1.png",
-  fotos:[
-    "img/frut2.png",
+  p: 18.90,
+  o: 0.0,
+  s: 99999999,
+  c: ["#174a9c", "#39a9e8"],
+  q: 1,
+  e: "🚀",
+  img: "IMG 1/2026-13B/14B-1.png",
+  fotos: [
+    "IMG 1/2026-13B/14B-2.png",
+    "IMG 1/2026-13B/14B-3.png"
   ]
-  
 },
+
+{
+  id: 13,
+  n: "DIY DINO TOOL SET - 221 PIEZAS",
+  d: `🦖 DIY DINO TOOL SET - 221 PIEZAS
+  🔧 Juego de construcción con temática de dinosaurios.
+  🦕 Incluye herramientas y piezas para crear diferentes modelos.
+  🧠 Estimula la creatividad, imaginación y coordinación motora.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 18.90,
+  o: 0.0,
+  s: 99999999,
+  c: ["#59a832", "#f3b52b"],
+  q: 1,
+  e: "🦖",
+  img: "IMG 1/2026-13B/15B-1.png",
+  fotos: [
+    "IMG 1/2026-13B/15B-2.png",
+    "IMG 1/2026-13B/15B-3.png"
+  ]
+},
+
+{
+  id: 14,
+  n: "PISTOLA DE BURBUJAS RIBBLE - 6 ORIFICIOS",
+  d: `🫧 PISTOLA DE BURBUJAS RIBBLE
+  🔫 Divertida pistola automática para crear muchas burbujas.
+  🫧 Cuenta con 6 orificios para generar burbujas.
+  🌈 Incluye luces LED de colores.
+  ✋ Fácil de utilizar y cómoda para los pequeños.
+  🎨 Ideal para juegos, fiestas y actividades al aire libre.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 7.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#19a9e8", "#ed4a9b"],
+  q: 1,
+  e: "🫧",
+  img: "IMG 1/AL-30.png",
+  fotos: [
+    "IMG 1/AL-30.png",
+    "IMG 1/AL-30.png"
+  ]
+},
+
+{
+  id: 15,
+  n: "PISTOLA DINOSAURIO T-EX01 NARANJA",
+  d: `🦖 PISTOLA DINOSAURIO LANZADOR DE DARDOS
+  🟠 Diseño de dinosaurio color naranja.
+  🎯 Lanzador de dardos de espuma.
+  🦕 Mandíbula articulada y cola móvil.
+  🎯 Incluye 5 dardos.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 10.5,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ff6b00", "#333333"],
+  q: 1,
+  e: "🦖",
+  img: "IMG 1/DINO/821-1.png",
+  fotos: [
+    "IMG 1/DINO/821-1.png",
+    "IMG 1/DINO/821-1.png"
+  ]
+},
+
+{
+  id: 16,
+  n: "PISTOLA DINOSAURIO T-EX02 ROJA",
+  d: `🦖 PISTOLA DINOSAURIO LANZADOR DE DARDOS
+  🔴 Diseño de dinosaurio color rojo.
+  🎯 Lanzador de dardos de espuma.
+  🦕 Mandíbula articulada y cola móvil.
+  🎯 Incluye 5 dardos.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 10.5,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ed2024", "#333333"],
+  q: 1,
+  e: "🦖",
+  img: "IMG 1/DINO/821-2.png",
+  fotos: [
+    "IMG 1/DINO/821-2.png",
+    "IMG 1/DINO/821-2.png"
+  ]
+},
+
+{
+  id: 17,
+  n: "PISTOLA DINOSAURIO T-EX03 VERDE",
+  d: `🦖 PISTOLA DINOSAURIO LANZADOR DE DARDOS
+  🟢 Diseño de dinosaurio color verde.
+  🎯 Lanzador de dardos de espuma.
+  🦕 Diseño articulado.
+  🎯 Incluye 5 dardos.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 10.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#65c900", "#333333"],
+  q: 1,
+  e: "🦖",
+  img: "IMG 1/DINO/821-3.png",
+  fotos: [
+    "IMG 1/DINO/821-3.png",
+    "IMG 1/DINO/821-3.png"
+  ]
+},
+
+{
+  id: 18,
+  n: "SPINNING TOP TOYS - 002-JP",
+  d: `🌀 JUGUETE SPINNING TOP TOYS
+  🌈 Divertido juguete giratorio de colores.
+  🎯 Ideal para jugar y experimentar con el movimiento.
+  🧠 Estimula la coordinación y la imaginación.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 2.5,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ec4899", "#38bdf8"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/SPIN/002-JP.png",
+  fotos: [
+    "IMG 1/SPIN/002-JP.png",
+    "IMG 1/SPIN/002-JP.png"
+  ]
+},
+
+{
+  id: 19,
+  n: "JUEGO SPIN - 0116",
+  d: `🌀 JUEGO GIRATORIO SPIN
+  🎨 Diseño colorido y divertido.
+  🌀 Permite experimentar con diferentes movimientos.
+  🧠 Favorece la coordinación y creatividad.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 2.5,
+  o: 0.0,
+  s: 99999999,
+  c: ["#32a852", "#facc15"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/SPIN/0116.png",
+  fotos: [
+    "IMG 1/SPIN/0116.png",
+    "IMG 1/SPIN/0116.png"
+  ]
+},
+
+{
+  id: 20,
+  n: "PRESSURE SPIN - 808-A15",
+  d: `🌀 PRESSURE SPIN
+  🎯 Divertido juguete giratorio.
+  🌈 Diseño colorido con diferentes elementos.
+  🧠 Estimula la coordinación y la imaginación.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 2.5,
+  o: 0.0,
+  s: 99999999,
+  c: ["#16a34a", "#2563eb"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/SPIN/808-A15.png",
+  fotos: [
+    "IMG 1/SPIN/808-A15.png",
+    "IMG 1/SPIN/808-A15.png"
+  ]
+},
+
+{
+  id: 21,
+  n: "GYROSCOPE SPIN - 888-9A",
+  d: `🌀 GYROSCOPE SPIN
+  🌈 Juguete giratorio con diseño llamativo.
+  🎯 Divertido para jugar y experimentar.
+  🧠 Estimula la coordinación y creatividad.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 2.5,
+  o: 0.0,
+  s: 99999999,
+  c: ["#2563eb", "#ec4899"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/SPIN/888-9A.png",
+  fotos: [
+    "IMG 1/SPIN/888-9A.png",
+    "IMG 1/SPIN/888-9A.png"
+  ]
+},
+
+
+{
+  id: 22,
+  n: "STUNT ROBOT DOG - CX-113",
+  d: `🤖 ROBOT PERRO STUNT DOG
+  🐶 Divertido robot con diseño de perro.
+  🚗 Diseño futurista con ruedas para desplazarse.
+  🎮 Ideal para juegos y entretenimiento infantil.
+  🧠 Estimula la imaginación y creatividad.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 60.0,
+  o: 65,
+  s: 99999999,
+  c: ["#1769aa", "#252525"],
+  q: 1,
+  e: "🤖",
+  img: "IMG 1/ROBT/CX-113.png",
+  fotos: [
+    "IMG 1/ROBT/CX-1.png"
+  ]
+},
+
+{
+  id: 23,
+  n: "PELOTA INFLABLE - DISEÑOS INFANTILES",
+  d: `⚽ PELOTA INFLABLE INFANTIL
+  🌈 Diseños infantiles y colores variados.
+  🎨 Diferentes modelos y personajes.
+  💨 Fácil de inflar y desinflar.
+  💪 Material resistente y duradero.
+  📏 Diámetro aproximado: 20 a 25 cm.
+  🏖️ Ideal para jugar en casa, parque y playa.
+  👶 Ideal para niños.`,
+  p: 0.8,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ff4081", "#2196f3"],
+  q: 1,
+  e: "⚽",
+  img: "IMG 1/PELOT/ball-10.png",
+  fotos: []
+},
+
+{
+  id: 24,
+  n: "BOTELLA INFANTIL JELLYFISH - MG-66",
+  d: `🧴 BOTELLA INFANTIL JELLYFISH
+  🌈 Diseños infantiles coloridos y divertidos.
+  🧸 Decoraciones con personajes y figuras llamativas.
+  💧 Ideal para llevar bebidas.
+  🎒 Perfecta para el colegio, paseos y actividades diarias.
+  👧 Diseño práctico para los pequeños.`,
+  p: 5.8,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ed70c5", "#8b5ce5"],
+  q: 1,
+  e: "🧴",
+  img: "IMG 1/BOTELLA/MG-6.png",
+  fotos: [
+    "IMG 1/BOTELLA/MG-66.png"
+  ]
+},
+
+{
+  id: 25,
+  n: "SQUEEZE CHEESE - QUESO DE JUGUETE",
+  d: `🧀 SQUEEZE CHEESE - QUESO DE JUGUETE
+  🧀 Divertido juguete con diseño de queso.
+  🌈 Color amarillo llamativo.
+  ✋ Ideal para juegos de imaginación.
+  🧠 Estimula la creatividad y coordinación.
+  🎁 Ideal para regalar y jugar.
+  👶 Edad recomendada: 3 años a más.`,
+  p: 12.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ffca28", "#ff8f00"],
+  q: 1,
+  e: "🧀",
+  img: "IMG 1/QUESO/QUESO1.png",
+  fotos: [
+    "IMG 1/QUESO/QUESO2.png",
+    "IMG 1/QUESO/QUESO3.png"
+  ]
+},
+
+
+{
+  id: 26,
+  n: "GOLD SQUISHY - JSC-027C",
+  d: `🧈 GOLD SQUISHY
+  📦 Código: JSC-027C
+  📏 Medida: 12.5 x 5 x 2.5 cm`,
+  p: 3.80,
+  o: 0.0,
+  s: 99999999,
+  c: ["#e5a900", "#f5d34e"],
+  q: 1,
+  e: "🧈",
+  img: "IMG 1/MANT/JSC-027C.png",
+  fotos: []
+},
+
+{
+  id: 27,
+  n: "BUTTER SQUISHY - FULL2603",
+  d: `🧈 BUTTER SQUISHY
+  📦 Código: FULL2603
+  📏 Medida: 23 x 6 cm`,
+  p: 3.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f5d000", "#e9a900"],
+  q: 1,
+  e: "🧈",
+  img: "IMG 1/MANT/FULL2603.png",
+  fotos: []
+},
+
+{
+  id: 28,
+  n: "BUTTER SQUISHY - FUL2610",
+  d: `🧈 BUTTER SQUISHY
+  📦 Código: FUL2610
+  📏 Medida: 13.5 cm`,
+  p: 3.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f5d000", "#e9a900"],
+  q: 1,
+  e: "🧈",
+  img: "IMG 1/MANT/FUL2610.png",
+  fotos: []
+},
+
+{
+  id: 29,
+  n: "BUTTER SQUISHY - FUL2610A",
+  d: `🧈 BUTTER SQUISHY
+  📦 Código: FUL2610A
+  📏 Medida: 13.5 x 4 x 4 cm`,
+  p: 3.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f5d000", "#e9a900"],
+  q: 1,
+  e: "🧈",
+  img: "IMG 1/MANT/FUL2610A.png",
+  fotos: []
+},
+
+{
+  id: 30,
+  n: "BUTTER SQUISHY GIGANTE - FUL2603",
+  d: `🧈 BUTTER SQUISHY GIGANTE
+  📦 Código: FUL2603
+  📏 Medida: Gigante`,
+  p: 8.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f5d000", "#e9a900"],
+  q: 1,
+  e: "🧈",
+  img: "IMG 1/MANT/FUL2603.png",
+  fotos: []
+},
+
+{
+  id: 31,
+  n: "FRESA SQUISHY - JUGUETE ANTIESTRÉS",
+  d: `🍓 FRESA SQUISHY
+  📦 Código: FRESA
+  📏 Medida: Diseño de fresa.
+  11CM * 11CM`,
+  p: 12.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ed1c24", "#43a047"],
+  q: 1,
+  e: "🍓",
+  img: "IMG 1/FRESA/fresa.png",
+  fotos: [
+    "IMG 1/FRESA/fresa2.png",
+    "IMG 1/FRESA/fresa1.png"
+  ]
+},
+
+{
+  id: 32,
+  n: "PIÑA SQUISHY - JUGUETE ANTIESTRÉS",
+  d: `🍍 PIÑA SQUISHY
+  📦 Código: PIÑA
+  📏 Medida: 11 x 11 cm.`,
+  p: 12.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f5c400", "#43a047"],
+  q: 1,
+  e: "🍍",
+  img: "IMG 1/PIÑA/piña.png",
+  fotos: [
+    "IMG 1/PIÑA/piña1.png"
+  ]
+},
+
+{
+  id: 33,
+  n: "SQUISHY BUN - JMP-05",
+  d: `🌈 SQUISHY BUN
+  📦 Código: JMP-05
+  📏 Medida: 8 x 8 cm
+  💡 Con luces LED.`,
+  p: 4.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ec4899", "#38bdf8"],
+  q: 1,
+  e: "🌈",
+  img: "IMG 1/dump/jmp-05.png",
+  fotos: []
+},
+
+{
+  id: 34,
+  n: "SQUISHY BUN - MP-01",
+  d: `🌈 SQUISHY BUN
+  📦 Código: MP-01
+  📏 Medida: 8 x 8 cm
+  💡 Con luces LED.`,
+  p: 4.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ec4899", "#38bdf8"],
+  q: 1,
+  e: "🌈",
+  img: "IMG 1/dump/mp-01.png",
+  fotos: []
+},
+
+{
+  id: 35,
+  n: "SQUISHY CROISSANT - BMC-168",
+  d: `🥐 SQUISHY CROISSANT
+  📦 Código: BMC-168
+  📏 Medida: 11.5 x 7 x 6.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🥐",
+  img: "IMG 1/PAN/bmc-168.png",
+  fotos: []
+},
+
+{
+  id: 36,
+  n: "SQUISHY TOSTADITA - BMV-137",
+  d: `🍞 SQUISHY TOSTADITA
+  📦 Código: BMV-137
+  📏 Medida: 9 x 9 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🍞",
+  img: "IMG 1/PAN/bmv-137.png",
+  fotos: []
+},
+
+{
+  id: 37,
+  n: "SQUISHY GALLETA BISCOCHO - 038B",
+  d: `🍪 SQUISHY GALLETA BISCOCHO
+  📦 Código: 038B
+  📏 Medida: 12 x 7 x 6 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🍪",
+  img: "IMG 1/PAN/-038b.png",
+  fotos: []
+},
+
+{
+  id: 38,
+  n: "PAN CERDITO SQUISHY - 130",
+  d: `🐷 PAN CERDITO SQUISHY
+  📦 Código: 130
+  📏 Medida: 10 x 9.8 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🐷",
+  img: "IMG 1/PAN/130.png",
+  fotos: []
+},
+
+{
+  id: 39,
+  n: "PAN SQUISHY - BMC-100",
+  d: `🥖 PAN SQUISHY
+  📦 Código: BMC-100
+  📏 Medida: 21 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🥖",
+  img: "IMG 1/PAN/bmc-100.png",
+  fotos: []
+},
+
+{
+  id: 40,
+  n: "PAN DULCE SQUISHY - BMC-102",
+  d: `🥐 PAN DULCE SQUISHY
+  📦 Código: BMC-102
+  📏 Medida: 12 x 5.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🥐",
+  img: "IMG 1/PAN/bmc-102.png",
+  fotos: []
+},
+
+{
+  id: 41,
+  n: "PAN SQUISHY GATITO - BMC-104",
+  d: `🐱 PAN SQUISHY GATITO
+  📦 Código: BMC-104
+  📏 Medida: 10 x 10 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🐱",
+  img: "IMG 1/PAN/bmc-104.png",
+  fotos: []
+},
+
+{
+  id: 42,
+  n: "PAN TRENZADO SQUISHY - BMC-106",
+  d: `🥖 PAN TRENZADO SQUISHY
+  📦 Código: BMC-106
+  📏 Medida: 15.5 x 6.5 x 4.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🥖",
+  img: "IMG 1/PAN/bmc-106.png",
+  fotos: []
+},
+
+{
+  id: 43,
+  n: "SQUISHY PERRITO PAN - BMC-116",
+  d: `🐶 SQUISHY PERRITO PAN
+  📦 Código: BMC-116
+  📏 Medida: 10.5 x 9.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🐶",
+  img: "IMG 1/PAN/bmc-116.png",
+  fotos: []
+},
+
+{
+  id: 44,
+  n: "PAN DULCE SQUISHY - BMC-117",
+  d: `🥐 PAN DULCE SQUISHY
+  📦 Código: BMC-117
+  📏 Medida: 10 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🥐",
+  img: "IMG 1/PAN/bmc-117.png",
+  fotos: []
+},
+
+{
+  id: 45,
+  n: "SQUISHY TORTUGA PAN - BMC-120",
+  d: `🐢 SQUISHY TORTUGA PAN
+  📦 Código: BMC-120
+  📏 Medida: 12 x 10 x 6 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🐢",
+  img: "IMG 1/PAN/bmc-120.png",
+  fotos: []
+},
+
+{
+  id: 46,
+  n: "SQUISHY OSITO PAN - BMC-121",
+  d: `🐻 SQUISHY OSITO PAN
+  📦 Código: BMC-121
+  📏 Medida: 10 x 10 x 6.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🐻",
+  img: "IMG 1/PAN/bmc-121.png",
+  fotos: []
+},
+
+{
+  id: 47,
+  n: "PAN SQUISHY - BMC-125",
+  d: `🍞 PAN SQUISHY
+  📦 Código: BMC-125
+  📏 Medida: 14 x 6.5 x 7 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🍞",
+  img: "IMG 1/PAN/bmc-125.png",
+  fotos: []
+},
+
+{
+  id: 48,
+  n: "OSITO PAN SQUISHY - BMC-132",
+  d: `🐻 OSITO PAN SQUISHY
+  📦 Código: BMC-132
+  📏 Medida: 13.5 x 7.5 x 3.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🐻",
+  img: "IMG 1/PAN/bmc-132.png",
+  fotos: []
+},
+
+{
+  id: 49,
+  n: "SQUISHY HUEVITO - BMC-135",
+  d: `🍳 SQUISHY HUEVITO
+  📦 Código: BMC-135
+  📏 Medida: 10 x 6 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🍳",
+  img: "IMG 1/PAN/bmc-135.png",
+  fotos: []
+},
+
+{
+  id: 50,
+  n: "PAN SQUISHY - BMC-136",
+  d: `🥖 PAN SQUISHY
+  📦 Código: BMC-136
+  📏 Medida: 10 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🥖",
+  img: "IMG 1/PAN/bmc-136.png",
+  fotos: []
+},
+
+{
+  id: 51,
+  n: "COOKIE PETS SQUISHY - BMC-138",
+  d: `🍪 COOKIE PETS SQUISHY
+  📦 Código: BMC-138
+  📏 Medida: 10 x 10.5 cm`,
+  p: 8.00, o: 0.0, s: 99999999,
+  c: ["#e9a23b", "#f5d28b"], q: 1, e: "🍪",
+  img: "IMG 1/PAN/bmc-138.png",
+  fotos: []
+},
+
+{
+  id: 52,
+  n: "CAMIÓN TRUCK A CONTROL REMOTO",
+  d: `🚛 CAMIÓN TRUCK
+  📦 Código: TOM
+  📏 Medida de caja: 19.5 cm`,
+  p: 17.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ffb900", "#252525"],
+  q: 1,
+  e: "🚛",
+  img: "IMG 1/CAR/TOM/TOM.png",
+  fotos: [
+    "IMG 1/CAR/TOM/TOM1.png",
+    "IMG 1/CAR/TOM/TOM2.png",
+    "IMG 1/CAR/TOM/TOM3.png",
+    "IMG 1/CAR/TOM/TOM4.png"
+  ]
+},
+
+{
+  id: 53,
+  n: "RACING CAR - AUTO A CONTROL REMOTO",
+  d: `🚗 RACING CAR
+  📦 Código: C1
+  📏 Medida: 26 x 10 x 7 cm
+  🎮 Auto deportivo a control remoto.`,
+  p: 16.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ed2024", "#252525"],
+  q: 1,
+  e: "🏎️",
+  img: "IMG 1/CAR/c1.png",
+  fotos: []
+},
+
+{
+  id: 54,
+  n: "CAMIÓN EXCAVADORA A CONTROL REMOTO",
+  d: `🚜 CAMIÓN EXCAVADORA
+  📦 Código: 210-101
+  📏 Medida: 16 x 9.5 x 9 cm
+  🎮 Vehículo de construcción a control remoto.`,
+  p: 9.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ffb900", "#252525"],
+  q: 1,
+  e: "🚜",
+  img: "IMG 1/CAR/210-101.png",
+  fotos: []
+},
+
+{
+  id: 55,
+  n: "CAMIÓN VOLQUETE A CONTROL REMOTO",
+  d: `🚛 CAMIÓN VOLQUETE
+  📦 Código: 210-102
+  📏 Medida: 16 x 9.5 x 9 cm
+  🎮 Vehículo de construcción a control remoto.`,
+  p: 9.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ffb900", "#252525"],
+  q: 1,
+  e: "🚛",
+  img: "IMG 1/CAR/210-102.png",
+  fotos: []
+},
+
+{
+  id: 56,
+  n: "CAMIÓN CARGADOR CON PALA MÓVIL",
+  d: `🚜 CAMIÓN CARGADOR
+  📦 Código: 210-103
+  📏 Medida: 16 x 9.5 x 9 cm
+  🏗️ Pala móvil de construcción.`,
+  p: 9.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ffb900", "#252525"],
+  q: 1,
+  e: "🚜",
+  img: "IMG 1/CAR/210-103.png",
+  fotos: []
+},
+
+{
+  id: 57,
+  n: "MUÑECA BEBÉ CON COCHE Y ACCESORIOS",
+  d: `👧 MUÑECA BEBÉ
+  📦 Código: H11-1
+  📏 Medida de caja: 23 x 10 x 61 cm`,
+  p: 30.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f472b6", "#ec4899"],
+  q: 1,
+  e: "👧",
+  img: "IMG 1/MUÑECA/h11-1.png",
+  fotos: []
+},
+
+{
+  id: 58,
+  n: "BEBÉ CON COCHECITO - H11-2",
+  d: `👶 BEBÉ CON COCHECITO
+  📦 Código: H11-2
+  📏 Medida de caja: 23 x 10 x 61 cm`,
+  p: 30.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f472b6", "#ec4899"],
+  q: 1,
+  e: "👶",
+  img: "IMG 1/MUÑECA/h11-2.png",
+  fotos: []
+},
+
+{
+  id: 59,
+  n: "BABY ME - SET DE MUÑECA",
+  d: `👧 BABY ME
+  📦 Código: H11-3
+  📏 Medida de caja: 23 x 10 x 61 cm`,
+  p: 30.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f472b6", "#ec4899"],
+  q: 1,
+  e: "👧",
+  img: "IMG 1/MUÑECA/h11-3.png",
+  fotos: []
+},
+
+{
+  id: 60,
+  n: "MUÑECA BEBÉ CON COCHE Y ACCESORIOS",
+  d: `👧 MUÑECA BEBÉ
+  📦 Código: H11-4
+  📏 Medida de caja: 22 x 10 x 61 cm`,
+  p: 30.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f472b6", "#ec4899"],
+  q: 1,
+  e: "👧",
+  img: "IMG 1/MUÑECA/h11-4.png",
+  fotos: []
+},
+
+{
+  id: 61,
+  n: "ELEFANTE MUSICAL CON LUCES",
+  d: `🐘 ELEFANTE MUSICAL
+  📦 Código: 664B
+  📏 Medida: 20 x 14 cm`,
+  p: 17.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#2196f3", "#facc15"],
+  q: 1,
+  e: "🐘",
+  img: "IMG 1/ROBOT1/664b.png",
+  fotos: []
+},
+
+{
+  id: 62,
+  n: "DANCING PRINCESS",
+  d: `👸 DANCING PRINCESS
+  📦 Código: 8811-88
+  📏 Medida: 16 x 13 cm`,
+  p: 18.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ec4899", "#a855f7"],
+  q: 1,
+  e: "👸",
+  img: "IMG 1/ROBOT1/8811-88.png",
+  fotos: []
+},
+
+{
+  id: 63,
+  n: "POLICE CAR - AUTO POLICIAL",
+  d: `🚔 POLICE CAR
+  📦 Código: KH-36
+  📏 Medida: 26 x 10 cm`,
+  p: 15.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#2563eb", "#252525"],
+  q: 1,
+  e: "🚔",
+  img: "IMG 1/ROBOT1/kh-36.png",
+  fotos: []
+},
+
+{
+  id: 64,
+  n: "PRINCESS - MUÑECA MUSICAL",
+  d: `👸 PRINCESS
+  📦 Código: LD-603
+  📏 Medida: 21.2 x 13 x 12.5 cm`,
+  p: 18.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#ec4899", "#a855f7"],
+  q: 1,
+  e: "👸",
+  img: "IMG 1/ROBOT1/ld-603.png",
+  fotos: []
+},
+
+{
+  id: 65,
+  n: "SIX CLAW ROBOT",
+  d: `🤖 SIX CLAW ROBOT
+  📦 Código: ZR229
+  📏 Medida: 18 x 13.5 x 14 cm`,
+  p: 18.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#e53935", "#252525"],
+  q: 1,
+  e: "🤖",
+  img: "IMG 1/ROBOT1/zr229.png",
+  fotos: []
+},
+
+{
+  id: 66,
+  n: "MINI VENTILADOR DE ESCRITORIO",
+  d: `🌀 MINI VENTILADOR DE ESCRITORIO
+  📦 Código: 6865
+  📏 Medida: 11 x 13 x 4 cm`,
+  p: 12.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#a78bfa", "#38bdf8"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/VENTILADOR/6865.png",
+  fotos: []
+},
+
+{
+  id: 67,
+  n: "MINI VENTILADOR DE MANO - T300",
+  d: `🌀 MINI VENTILADOR DE MANO
+  📦 Código: T300
+  📏 Medida: 14 x 7 x 4 cm`,
+  p: 9.50,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f472b6", "#22c55e"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/VENTILADOR/t300.png",
+  fotos: []
+},
+
+{
+  id: 68,
+  n: "MINI VENTILADOR DE MANO - 777-21",
+  d: `🌀 MINI VENTILADOR DE MANO
+  📦 Código: 777-21
+  📏 Medida: 19.4 x 8.9 x 7 cm`,
+  p: 12.00,
+  o: 0.0,
+  s: 99999999,
+  c: ["#f472b6", "#38bdf8"],
+  q: 1,
+  e: "🌀",
+  img: "IMG 1/VENTILADOR/777-21.png",
+  fotos: []
+}
+
+
+
+
+
+
 
 
 
